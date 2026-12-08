@@ -1,0 +1,95 @@
+/* hallmark · tokens · qrOpinia · deal: manual (brand-locked palette from claude/brand-qropinia.md) */
+:root {
+  /* colour — brand */
+  --c-ink: #0A1729;
+  --c-ink-2: #0F2440;
+  --c-ink-3: #16345C;
+  --c-ink-4: #1E4578;
+  --c-ink-deep: #050C18;
+  --c-paper: #FDFBF6;
+  --c-paper-2: #F8F4EA;
+  --c-paper-3: #F3EEE2;
+  --c-white: #FFFFFF;
+  --c-gold: #F0B429;
+  --c-gold-hi: #FADB5F;
+  --c-gold-text: #B44D12;          /* 5.06:1 on paper — gold as text */
+  --c-gold-mark: #DE911D;          /* wordmark only (logotype, exempt from text contrast) */
+  --c-error: #B42D2D;              /* 5.9:1 on paper */
+
+  /* colour — product mock (example client colours, after the reference card) */
+  --c-mock-paper: #FFFFFF;
+  --c-mock-ink: #4A1616;
+  --c-mock-accent: #E2372B;
+  --c-mock-text: #3B3B3B;
+  --c-mock-qr: #141414;
+
+  /* colour — stand materials */
+  --c-acrylic: rgba(255, 255, 255, .42);
+  --c-acrylic-hi: rgba(255, 255, 255, .85);
+  --c-acrylic-edge: rgba(120, 138, 156, .45);
+  --c-acrylic-sheen: rgba(255, 255, 255, .38);
+  --c-wood: #E3C6A2;
+  --c-wood-2: #D7B68E;
+  --c-wood-top: #EDD8BC;
+  --c-wood-edge: rgba(122, 84, 46, .28);
+  --c-wood-grain: rgba(150, 108, 66, .16);
+  --c-wood-slot: #7E6146;
+
+  /* colour — roles */
+  --c-text: var(--c-ink);
+  --c-text-2: rgba(10, 23, 41, .72);
+  --c-text-3: rgba(10, 23, 41, .62);
+  --c-line: rgba(10, 23, 41, .12);
+  --c-line-strong: rgba(10, 23, 41, .22);
+  --c-on-ink: var(--c-paper);
+  --c-on-ink-2: rgba(253, 251, 246, .74);
+  --c-on-ink-line: rgba(253, 251, 246, .14);
+  --c-focus: var(--c-ink-4);
+  --c-focus-on-ink: var(--c-gold-hi);
+  --c-shadow: rgba(10, 23, 41, .14);
+  --c-shadow-deep: rgba(10, 23, 41, .28);
+  --c-glass: rgba(255, 255, 255, .55);
+  --c-glass-edge: rgba(255, 255, 255, .9);
+
+  /* type */
+  --f-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --f-mock-hand: "Caveat", "Segoe Print", cursive;
+  --f-mock-script: "Great Vibes", "Snell Roundhand", cursive;
+  --f-mock-sans: "Fira Sans", var(--f-sans);
+  --t-xs: .8125rem;
+  --t-sm: .9375rem;
+  --t-base: 1.0625rem;
+  --t-lg: 1.25rem;
+  --t-xl: 1.5rem;
+  --t-2xl: clamp(1.625rem, 1.2rem + 1.4vw, 2.125rem);
+  --t-3xl: clamp(2.125rem, 1.4rem + 2.8vw, 3.5rem);
+  --t-display: clamp(2.75rem, 1.6rem + 4.6vw, 5.25rem);
+  --t-numeral: clamp(4rem, 2rem + 8vw, 8.5rem);
+  --lh-tight: 1.02;
+  --lh-head: 1.1;
+  --lh-body: 1.6;
+  --tr-display: -.035em;
+  --tr-head: -.025em;
+  --measure: 62ch;
+
+  /* space (4/8) */
+  --s-1: .25rem; --s-2: .5rem; --s-3: .75rem; --s-4: 1rem; --s-5: 1.5rem;
+  --s-6: 2rem; --s-7: 3rem; --s-8: 4rem; --s-9: 6rem; --s-10: 8rem;
+  --section-y: clamp(4.5rem, 3rem + 6vw, 8rem);
+  --gutter: clamp(1.25rem, .6rem + 3vw, 2.5rem);
+  --w-max: 1200px;
+  --gap: clamp(1.25rem, .8rem + 2vw, 2.5rem);
+
+  /* shape */
+  --r-sm: 10px;
+  --r-md: 16px;
+  --r-lg: 28px;
+  --r-pill: 999px;
+
+  /* motion */
+  --ease: cubic-bezier(.2, .7, .2, 1);
+  --ease-spring: cubic-bezier(.3, 1.4, .5, 1);
+  --dur-1: 140ms;
+  --dur-2: 240ms;
+  --dur-3: 600ms;
+}
