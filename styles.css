@@ -566,3 +566,4 @@ fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
 .footer:has(.footer__legal:only-child) { padding-block: var(--s-6); }
 .footer__legal:only-child { border-top: 0; padding-top: 0; }
 #produkty .head { max-width: 52rem; }
+:where(section, main)[tabindex="-1"]:focus { outline: none; }
